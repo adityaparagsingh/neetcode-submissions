@@ -1,5 +1,5 @@
 # NeetCode Solutions — @adityaparagsingh
-
+***This repo also consists of wrong / brute force methods***
 A collection of my **NeetCode problem solutions**, automatically pushed to this repository as I solve problems.
 
 This repository is mainly used to **track my DSA progress**, maintain my solutions, and build consistency while preparing for coding interviews and competitive programming.
