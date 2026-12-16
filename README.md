@@ -1,5 +1,7 @@
 # NeetCode Solutions — @adityaparagsingh
-#**This repo also consists of wrong / brute force methods**
+```diff
+- This repo also consists of wrong / brute force methods
+```
 
 
 A collection of my **NeetCode problem solutions**, automatically pushed to this repository as I solve problems.
